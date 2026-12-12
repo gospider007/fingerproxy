@@ -55,9 +55,16 @@
 
 # quick start
 ## Installation
-### github
+### github (pip)
 ```bash
 pip install --force-reinstall git+https://github.com/gospider007/fingerproxy.git
+```
+### uv (tool)
+```bash
+uv tool install \
+  --reinstall \
+  --with psutil \
+  git+https://github.com/gospider007/fingerproxy.git
 ```
 ### gitee
 ```bash
@@ -66,21 +73,24 @@ pip install --force-reinstall git+https://gitee.com/gospider007/fingerproxy.git
 
 ## Run FingerProxy
 ```
-fingerproxy
+PYTHONIOENCODING=utf-8 fingerproxy
 ```
 ## Stop FingerProxy
 ```
-fingerproxy_stop
+PYTHONIOENCODING=utf-8 fingerproxy_stop
 ```
 ## Example Output:
 ```
 listening on: 127.0.0.1:8080
 ```
-## Uninstall
+## Uninstall (pip)
 ```bash
 pip uninstall fingerproxy
 ```
-
+## Uninstall (uv tool)
+```bash
+uv tool uninstall fingerproxy
+```
 
 
 # Once the server is running on http://127.0.0.1:8080, you can make requests using any HTTP client:
